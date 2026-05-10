@@ -1,0 +1,8 @@
+backend/.venv/
+backend/uploads/
+backend/projects/
+backend/exports/
+frontend/node_modules/
+frontend/dist/
+.dev-pids.json
+*.pyc

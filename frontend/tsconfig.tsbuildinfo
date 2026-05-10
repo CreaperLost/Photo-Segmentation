@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/api.ts","./src/main.tsx","./src/types.ts","./src/components/assetlist.tsx","./src/components/canvaseditor.tsx","./src/components/detectionpanel.tsx","./src/components/exportpanel.tsx","./src/components/ocrpanel.tsx","./src/components/toolbar.tsx"],"version":"5.9.3"}
